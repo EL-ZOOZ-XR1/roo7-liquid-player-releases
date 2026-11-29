@@ -19,4 +19,6 @@ Direct link for v1.0.0:
 
 ![Roo7 Liquid Player — screenshot 3](docs/screenshots/03.png)
 
+![Roo7 Liquid Player — Settings](docs/screenshots/04.png)
+
 Requires **Windows x64**. Source code is private. License: all rights reserved.
