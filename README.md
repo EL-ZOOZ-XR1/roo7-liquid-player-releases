@@ -11,4 +11,12 @@ Direct link for v1.0.0:
 
 > Installing over an older copy: uninstall the previous version first. The new uninstaller deletes the old library data, so export/backup anything you want to keep.
 
+## Screenshots
+
+![Roo7 Liquid Player — screenshot 1](docs/screenshots/01.png)
+
+![Roo7 Liquid Player — screenshot 2](docs/screenshots/02.png)
+
+![Roo7 Liquid Player — screenshot 3](docs/screenshots/03.png)
+
 Requires **Windows x64**. Source code is private. License: all rights reserved.
