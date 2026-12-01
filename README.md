@@ -6,7 +6,15 @@
 
 A liquid-glass Windows player by **Zeyad Mousa**. Your library, playlists, artwork and lyrics — offline by default, with optional licensed online search. No account, no ads, no telemetry.
 
-[**Download v1.2.0 for Windows**](https://github.com/EL-ZOOZ-XR1/roo7-liquid-player-releases/releases/download/v1.2.0/Roo7-Liquid-Player-Setup-1.2.0.exe) · [All releases](https://github.com/EL-ZOOZ-XR1/roo7-liquid-player-releases/releases)
+### Downloads
+
+| Edition | Version | File | Link |
+| --- | --- | --- | --- |
+| Windows | **v1.2.0** | `Roo7-Liquid-Player-Setup-1.2.0.exe` | [Download](https://github.com/EL-ZOOZ-XR1/roo7-liquid-player-releases/releases/download/v1.2.0/Roo7-Liquid-Player-Setup-1.2.0.exe) |
+| Windows (legacy) | v1.0.0 | `Roo7-Liquid-Player-Setup-1.0.0.exe` | [Download](https://github.com/EL-ZOOZ-XR1/roo7-liquid-player-releases/releases/download/v1.0.0/Roo7-Liquid-Player-Setup-1.0.0.exe) |
+| Android | **v1.2.0** | `Roo7-Liquid-Player-1.2.0.apk` | [Download](https://github.com/EL-ZOOZ-XR1/roo7-liquid-player-android/releases/download/v1.2.0/Roo7-Liquid-Player-1.2.0.apk) |
+
+[All Windows releases](https://github.com/EL-ZOOZ-XR1/roo7-liquid-player-releases/releases) · [All Android releases](https://github.com/EL-ZOOZ-XR1/roo7-liquid-player-android/releases)
 
 [![Version](https://img.shields.io/badge/Version-v1.2.0-38bdf8?style=for-the-badge&labelColor=0b0b12)](https://github.com/EL-ZOOZ-XR1/roo7-liquid-player-releases/releases/latest)
 [![Windows](https://img.shields.io/badge/Windows-10%20%7C%2011-0078d4?style=for-the-badge&labelColor=0b0b12&logo=windows&logoColor=white)](https://github.com/EL-ZOOZ-XR1/roo7-liquid-player-releases/releases/latest)
@@ -59,6 +67,14 @@ Write and save lyrics for every track, and open them from the dock or fullscreen
 Built-in presets, custom wallpaper, auto-sync to the playing artwork and adjustable blur.
 
 ![Wallpaper settings](promo/08-wallpaper.png)
+
+## Roo7 on Android
+
+The same player, built for Android 11+: native playback, MediaSession controls, real folder trees, playlists, fullscreen lyrics, a live motion backdrop and a 5-band equalizer.
+
+- [Android v1.2.0 APK](https://github.com/EL-ZOOZ-XR1/roo7-liquid-player-android/releases/download/v1.2.0/Roo7-Liquid-Player-1.2.0.apk)
+- [Screenshots and features](https://github.com/EL-ZOOZ-XR1/roo7-liquid-player-android#screenshots)
+- [Android source](https://github.com/EL-ZOOZ-XR1/roo7-liquid-player-android)
 
 ## Install
 
